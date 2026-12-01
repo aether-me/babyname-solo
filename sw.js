@@ -1,7 +1,7 @@
 /* Service worker BabyName Solo.
    BUILD подставляется при публикации: смена значения создаёт новый кэш
    и заставляет браузер обновить приложение. */
-const BUILD = "ec632c23";
+const BUILD = "860dd82d";
 const CACHE = "babyname-solo-" + BUILD;
 const PRECACHE = [
   "./",
